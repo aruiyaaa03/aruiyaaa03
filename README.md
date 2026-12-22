@@ -52,9 +52,13 @@ Stay with us to learn, grow, and protect the cyber world. 🌍
 
 ## 🧑‍💻 About Me
 
-<table>
-<tr>
-<td width="55%">
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="360" alt="3D Hacker Animation" />
+
+</div>
+
+<br>
 
 - 👨‍💻 **Currently working on:** Termux & Python
 - 💬 **Ask me about:** Cyber Security & Ethical Hacking Basics
@@ -62,15 +66,6 @@ Stay with us to learn, grow, and protect the cyber world. 🌍
 - 😎 **Pronouns:** Uff Bb'z
 - ⚡ **Fun fact:** KCY = Kushtia City Cyber Yard 🐱
 - 🔥 **Motto:** Ariyan Always Trust Himself
-
-</td>
-<td width="45%" align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="320" alt="3D Hacker" />
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -93,6 +88,94 @@ We also maintain **Termux Learning & Security Awareness Groups**.
 
 ---
 
+## 🛡 Khan Cyber Organisation
+
+**Author:** ARYN ZYQOR
+**Org:** Khan Cyber Organisation
+**Focus:** Security Research | Tool Development | Ethical Hacking
+
+- 🔐 Building open-source security tools
+- 🧠 Sharing knowledge on Termux & Python
+- ⚡ Real-world cybersecurity experiments
+- 🌐 Community-driven learning
+
+---
+
+## 🌐 Join KCY Official Platforms
+
+<p align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 📢 Telegram Channel
+<a href="https://t.me/aruiyaaa">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+
+</td>
+<td align="center" width="50%">
+
+### 📘 Facebook Page
+<a href="https://www.facebook.com/share/16139zKdip/">
+  <img src="https://img.shields.io/badge/Facebook%20Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### ▶️ YouTube
+<a href="https://youtube.com/@0x_aru">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+
+</td>
+<td align="center">
+
+### 🌍 Website
+<a href="https://arustech.pro.bd/">
+  <img src="https://img.shields.io/badge/Website-00FFAA?style=for-the-badge&logo=googlechrome&logoColor=black" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+### 🏠 Personal Site
+<a href="http://aruiyaaa03.pro.bd/">
+  <img src="https://img.shields.io/badge/Personal%20Site-FF69B4?style=for-the-badge&logo=aboutdotme&logoColor=white" />
+</a>
+
+</td>
+<td align="center">
+
+### 📚 Training List
+<a href="https://team71tranning.pages.dev/">
+  <img src="https://img.shields.io/badge/Training%20List-FFA500?style=for-the-badge&logo=bookstack&logoColor=white" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+
+### 🎁 Promo Site
+<a href="https://redeem-site-t71c.pages.dev/">
+  <img src="https://img.shields.io/badge/Promo%20Site-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+</p>
+
+---
+
 ## 🛠 Skills
 
 <p align="center">
@@ -105,22 +188,6 @@ We also maintain **Termux Learning & Security Awareness Groups**.
 - 🔐 Cyber Security Fundamentals
 - 🛠️ Bash Scripting
 - 📡 Linux Administration
-
----
-
-## 🔗 Links
-
-<p align="center">
-  <a href="https://www.facebook.com/share/1GNp3kXr6r/">
-    <img src="https://img.shields.io/badge/Facebook%20ID-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="https://www.facebook.com/share/1BDizkSFrE/">
-    <img src="https://img.shields.io/badge/Facebook%20Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="https://kcyservicelist.pages.dev/">
-    <img src="https://img.shields.io/badge/Website-00FFAA?style=for-the-badge&logo=googlechrome&logoColor=black" />
-  </a>
-</p>
 
 ---
 
